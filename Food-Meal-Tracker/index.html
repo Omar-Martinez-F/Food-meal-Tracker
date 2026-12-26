@@ -2,12 +2,28 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>food-meal-tracker</title>
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
+    <h1> Food Meal tracker</h1>
+
+    <p>Creat meals and track nuterns data to stay on top of your meal goals</p>
+
+    <form>
+      <label for="name">Meal Name</label><br>
+      <input type="text"><br> 
+      <label for="type">Meal Type</label><br>
+      <select name="type_meal" id="meal-select">
+        <option value=""> Please choose an option</option>
+        <option value="breakfast">Breakfast</option>
+        <option value="lunch">Lunch</option>
+        <option value="snack">Snack</option>
+        <option value="dinner">Dinner</option>
+      </select><br>
+      <label for="search">Food</label><br>
+      <input type="text"><br>
+      <input type="submit" value="Submit">
+    </form>
   </body>
 </html>
